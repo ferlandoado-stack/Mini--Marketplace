@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Encanto de Natal</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="topo">
+        🎄 Especial de Natal • Presentes que aquecem o coração
+    </div>
+
+    <header>
+        <a href="#" id="logo">🎄 Encanto <strong>de Natal</strong></a>
+
+        <nav>
+            <a href="#vitrine">Produtos</a>
+            <a href="#sobre">Sobre a loja</a>
+            <a href="#carrinho">
+                Meu carrinho
+                <span id="contador-carrinho">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+        <section id="banner">
+
+            <div>
+                <small>A magia está nos detalhes</small>
+
+                <h1>Um Natal cheio de encanto ✨</h1>
+
+                <p>
+                    Encontre presentes e decoração para tornar
+                    sua casa ainda mais especial.
+                </p>
+
+                <a href="#vitrine">Ver produtos →</a>
+            </div>
+
+            <div id="enfeites">
+                 
+            </div>
+
+        </section>
+
+        <!-- BENEFÍCIOS -->
+        <section id="beneficios">
+
+            <article>
+                <img src="imagens/Produto-2 JPG.webp" alt="Decoração de Natal" width="150px">
+                <div>
+                    <strong>Presentes especiais</strong>
+                    <small>Escolhas para surpreender</small>
+                   
+                </div>
+            </article>
+
+            <article>
+                <img src="imagens/produto-4  JGP.webp " alt="Decoração de Natal" width="150px">
+
+                <div>
+                    <strong>Entrega facilitada</strong>
+                    <small>Informe seu CEP no checkout</small>
+                </div>
+            </article>
+
+            <article>
+                <img src="imagens/produto-1 JPG.webp" alt="Decoração de Natal" width="130px">
+                <div>
+                    <strong>Feito com carinho</strong>
+                    <small>Um toque de magia natalina</small>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- LOJA E CARRINHO -->
+        <section id="loja">
+
+            <div id="catalogo">
+
+                <h2>🎅 Favoritos de Natal</h2>
+
+                <p>Escolha seus itens favoritos e adicione ao carrinho.</p>
+
+                <section id="vitrine"></section>
+
+            </div>
+
+            <aside id="carrinho">
+
+                <h2>Meu carrinho 🛍️</h2>
+
+                <p id="cart-items-label">0 itens</p>
+
+                <div id="lista-carrinho">
+                    <p>Seu carrinho está vazio.</p>
+                </div>
+
+                <div id="resumo-carrinho">
+
+                    <p>
+                        Total:
+                        <strong id="valor-total">R$ 0,00</strong>
+                    </p>
+
+                    <button id="btn-finalizar" disabled>
+                        Finalizar compra
+                    </button>
+
+                    <small>🔒 Checkout demonstrativo.</small>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+        <!-- CHECKOUT -->
+        <section id="checkout" class="hidden">
+
+            <h2>Finalizar seu pedido</h2>
+
+            <p>Informe o endereço de entrega.</p>
+
+            <div id="checkout-conteudo">
+
+                <form id="form-checkout">
+
+                    <h3>Endereço de entrega</h3>
+
+                    <div class="form-row cep-row">
+
+                        <div class="campo">
+                            <label for="input-cep">CEP</label>
+                            <input
+                                id="input-cep"
+                                name="cep"
+                                placeholder="00000-000"
+                                maxlength="9"
+                                required
+                            >
+                        </div>
+
+                        <button id="btn-buscar-cep" type="button">
+                            Buscar CEP
+                        </button>
+
+                    </div>
+
+                    <p id="cep-feedback"></p>
+
+                    <div class="campo">
+                        <label for="input-rua">Rua</label>
+                        <input id="input-rua" name="rua" required>
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="campo">
+                            <label for="input-bairro">Bairro</label>
+                            <input id="input-bairro" name="bairro" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="input-numero">Número</label>
+                            <input id="input-numero" name="numero" required>
+                        </div>
+
+                    </div>
+
+                    <div class="campo">
+                        <label for="input-cidade">Cidade/UF</label>
+                        <input id="input-cidade" name="cidade" required>
+                    </div>
+
+                    <button type="submit">
+                        Confirmar pedido
+                    </button>
+
+                </form>
+
+                <aside id="pedido">
+
+                    <h3>Resumo do pedido</h3>
+
+                    <div id="resumo-checkout"></div>
+
+                    <p>
+                        Total a pagar:
+                        <strong id="checkout-total">R$ 0,00</strong>
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+        <section id="mensagem-sucesso" class="hidden"></section>
+
+        <!-- SOBRE A LOJA -->
+        <section id="sobre">
+
+            <span>⭐</span>
+
+            <div>
+                <h2>Pequenos detalhes, grandes memórias.</h2>
+
+                <p>
+                    Uma loja demonstrativa criada para reunir
+                    ideias de presentes e decoração natalina.
+                    Boas festas e boas compras!
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <a href="#">🎄 Encanto de Natal</a>
+
+        <p>Projeto acadêmico • HTML, CSS e JavaScript.</p>
+
+        <small>
+            © <span id="ano-atual"></span>
+            Encanto de Natal.
+        </small>
+
+    </footer>
+
+</body>
+</html>
